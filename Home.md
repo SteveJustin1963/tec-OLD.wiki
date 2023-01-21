@@ -121,8 +121,11 @@
 
 
 
-### iterate 
-thru each years past sci and ee innovations, and later prospective future tech, guess/extrapolate future tech and proto into tec-1, eg quantum, qubit, as poor-bit, organic, dna, etc 
+## iterate 
+- thru each years past sci and ee innovations, 
+- and later prospective future tech, 
+- guess/extrapolate future tech 
+- and proto into tec-1, eg quantum, qubit, as poor-bit, organic, dna, etc 
 
 
 
@@ -134,3 +137,4 @@ thru each years past sci and ee innovations, and later prospective future tech, 
 
 ## ref
 - https://www.instructables.com/Versatile-IO-Extender-PCB-to-Control-Many-Nixie-Tu/
+- https://www.hackster.io/news/led-filament-clock-1bd3eab58ac1
